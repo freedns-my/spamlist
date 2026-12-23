@@ -24,5 +24,7 @@ The data is provided **“as is”**, without warranty of any kind. Spamlist / F
 ## Removal / appeals / contact
 
 - A listed owner or authorised representative can appeal at **https://spamlist.my/appeal**. Cleared entities leave the listed feed on the next sync.
+- Only moderator-confirmed real reports are exported. Pending/unreviewed reports are never published or exported; rejected reports are excluded. Legacy Sample demo rows are excluded from the feed.
+- Only moderator-confirmed real reports are exported. Pending/unreviewed reports are never published or exported; rejected reports are excluded. Legacy Sample demo rows are excluded from the feed.
 - Report a false/abusive entry or any data concern to **master@freedns.my**.
 - Security reports: **master@freedns.my** (please do not open public issues for vulnerabilities).

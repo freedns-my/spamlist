@@ -1,8 +1,42 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-23T12:50:07Z",
-    "count": 4,
+    "generated_at": "2026-12-23T13:00:09Z",
+    "count": 10,
     "items": [
+        {
+            "object": "entity",
+            "id": "ent_1b72223a62108aab800a",
+            "type": "email",
+            "value": "amiropop100@gmail.com",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-23T12:53:57Z",
+            "last_seen_at": "2026-12-23T12:53:57Z",
+            "listed_at": "2026-12-23T12:57:56Z",
+            "updated_at": "2026-12-23T12:57:56Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_e543bf5c85abf45bc1c7",
+            "type": "email",
+            "value": "c@8.d.b.0.6.3.0.0.0.7.4.0.1.0.0.2.ip6.arpa",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-23T12:51:13Z",
+            "last_seen_at": "2026-12-23T12:51:13Z",
+            "listed_at": "2026-12-23T12:52:31Z",
+            "updated_at": "2026-12-23T12:52:31Z"
+        },
         {
             "object": "entity",
             "id": "ent_77409d122d50d64e7d03",
@@ -22,6 +56,57 @@
         },
         {
             "object": "entity",
+            "id": "ent_5ab34d06cc0153859a70",
+            "type": "email",
+            "value": "khgbtrd@proton.me",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-23T12:47:12Z",
+            "last_seen_at": "2026-12-23T12:47:12Z",
+            "listed_at": "2026-12-23T12:50:18Z",
+            "updated_at": "2026-12-23T12:50:18Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_9c5f7f284ac99a83ea42",
+            "type": "email",
+            "value": "mugdyerim@mail4.uk",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-23T12:51:09Z",
+            "last_seen_at": "2026-12-23T12:51:09Z",
+            "listed_at": "2026-12-23T12:52:01Z",
+            "updated_at": "2026-12-23T12:52:01Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_22b8466520c39e78e6b9",
+            "type": "email",
+            "value": "muse01@6s.us.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-23T12:51:11Z",
+            "last_seen_at": "2026-12-23T12:51:11Z",
+            "listed_at": "2026-12-23T12:59:40Z",
+            "updated_at": "2026-12-23T12:59:40Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_b2ac2085731c07d985ae",
             "type": "email",
             "value": "naru@v.cd",
@@ -36,6 +121,23 @@
             "last_seen_at": "2026-12-23T12:43:14Z",
             "listed_at": "2026-12-23T12:46:28Z",
             "updated_at": "2026-12-23T12:47:25Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_a18f079a3449fcba3be2",
+            "type": "email",
+            "value": "ssrs.nl@cock.li",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-23T12:51:17Z",
+            "last_seen_at": "2026-12-23T12:51:17Z",
+            "listed_at": "2026-12-23T12:58:11Z",
+            "updated_at": "2026-12-23T12:58:11Z"
         },
         {
             "object": "entity",

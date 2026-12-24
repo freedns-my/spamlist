@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-24T03:50:03Z",
-    "count": 14,
+    "generated_at": "2026-12-24T04:20:04Z",
+    "count": 18,
     "items": [
         {
             "object": "entity",
@@ -226,6 +226,23 @@
         },
         {
             "object": "entity",
+            "id": "ent_d15e2e12c9e1ebfbfd98",
+            "type": "email",
+            "value": "zun97@muse.ai",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-24T03:43:14Z",
+            "last_seen_at": "2026-12-24T03:43:14Z",
+            "listed_at": "2026-12-24T04:18:40Z",
+            "updated_at": "2026-12-24T04:18:40Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_d45d0cca99deeb48f5eb",
             "type": "email",
             "value": "zzprobe9@example.com",
@@ -240,6 +257,57 @@
             "last_seen_at": "2026-12-23T12:41:16Z",
             "listed_at": "2026-12-23T12:45:53Z",
             "updated_at": "2026-12-23T12:45:53Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_7bcd072e49510c6a612a",
+            "type": "domain",
+            "value": "ahastock.pvf.cc",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-24T04:13:08Z",
+            "last_seen_at": "2026-12-24T04:13:08Z",
+            "listed_at": "2026-12-24T04:19:56Z",
+            "updated_at": "2026-12-24T04:19:56Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_78f7f29f3db1ea75e869",
+            "type": "domain",
+            "value": "usage.pvf.cc",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-24T04:13:18Z",
+            "last_seen_at": "2026-12-24T04:13:18Z",
+            "listed_at": "2026-12-24T04:18:48Z",
+            "updated_at": "2026-12-24T04:18:48Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_3e074aec5388747c1178",
+            "type": "domain",
+            "value": "xn--btty3gj6e.xyz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-24T04:13:13Z",
+            "last_seen_at": "2026-12-24T04:13:13Z",
+            "listed_at": "2026-12-24T04:19:32Z",
+            "updated_at": "2026-12-24T04:19:32Z"
         }
     ]
 }

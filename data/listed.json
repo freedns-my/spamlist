@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-26T13:48:27Z",
-    "count": 810,
+    "generated_at": "2026-12-26T19:00:03Z",
+    "count": 814,
     "items": [
         {
             "object": "entity",
@@ -138,6 +138,23 @@
             "last_seen_at": "2026-12-24T07:54:06Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_321b4e79c7c9118ef229",
+            "type": "email",
+            "value": "2031119564@qq.com",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-26T18:51:22Z",
+            "last_seen_at": "2026-12-26T18:51:22Z",
+            "listed_at": "2026-12-26T18:52:01Z",
+            "updated_at": "2026-12-26T18:52:01Z"
         },
         {
             "object": "entity",
@@ -10154,6 +10171,40 @@
         },
         {
             "object": "entity",
+            "id": "ent_f37195aeacfed126ba67",
+            "type": "domain",
+            "value": "mingxiao.bbroot.com",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-26T18:50:30Z",
+            "last_seen_at": "2026-12-26T18:50:30Z",
+            "listed_at": "2026-12-26T18:51:02Z",
+            "updated_at": "2026-12-26T18:51:02Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_befae21cac0362cb968e",
+            "type": "domain",
+            "value": "mingxiao.new.tg",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-26T18:51:22Z",
+            "last_seen_at": "2026-12-26T18:51:22Z",
+            "listed_at": "2026-12-26T18:52:01Z",
+            "updated_at": "2026-12-26T18:52:01Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_bd3fc5e368b867dd7cdc",
             "type": "domain",
             "value": "mj.pvf.cc",
@@ -12871,6 +12922,23 @@
             "last_seen_at": "2026-12-24T14:58:04Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_014698293c3aa0a32a48",
+            "type": "domain",
+            "value": "xiaoming.new.tg",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-26T18:50:16Z",
+            "last_seen_at": "2026-12-26T18:50:16Z",
+            "listed_at": "2026-12-26T18:51:01Z",
+            "updated_at": "2026-12-26T18:51:01Z"
         },
         {
             "object": "entity",

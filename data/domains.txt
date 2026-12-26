@@ -170,6 +170,8 @@ medu.cc.cd
 meng.xyz.ci
 meng0519.xyz.ci
 micrologus.xyz.ci
+mingxiao.bbroot.com
+mingxiao.new.tg
 mj.pvf.cc
 mjj.pvf.cc
 mjj.xyz.ci
@@ -330,6 +332,7 @@ xander.kz.ci
 xander.pvf.cc
 xander.xyz.ci
 xg.xyz.ci
+xiaoming.new.tg
 xn--btty3gj6e.kz.ci
 xn--btty3gj6e.xyz.ci
 xn.xyz.ci

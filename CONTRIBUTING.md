@@ -36,7 +36,7 @@ Once approved you can also request a write-enabled Developer API key at https://
 2. On merge, the Spamlist sync job (about every 10 minutes) validates the file and imports each report:
    - reports are attributed to your Spamlist account and channel `github`;
    - **every imported report starts as `unreviewed` (pending): it is NOT public, does NOT count toward risk/report count, and is NOT exported yet**;
-   - a moderator must verify the evidence and **confirm** the report before it appears in lookup, the API list or the GitHub feed. Merge gates import; confirmation gates publication;
+   - a moderator must verify the evidence and **confirm** the report before it appears in lookup, the API list or the GitHub feed. Merge gates import; confirmation gates publication. (The only exception is a future report submitted through an API/dashboard key that an administrator has marked trusted; GitHub imports always start pending and require confirmation.)
    - once confirmed, a pending entity becomes listed and risk/report count recalculate from confirmed reports only;
    - the public `data/` feed updates only from confirmed real reports, on the next sync after confirmation.
 3. If the file is invalid (bad schema, validation errors, too large), **the whole file is rejected atomically** — no partial import. The error is shown in the Spamlist admin console. Open a new PR with a corrected/new file (do not rewrite history).

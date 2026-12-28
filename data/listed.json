@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-27T12:10:02Z",
-    "count": 1338,
+    "generated_at": "2026-12-28T17:50:02Z",
+    "count": 1341,
     "items": [
         {
             "object": "entity",
@@ -3997,6 +3997,23 @@
             "last_seen_at": "2026-12-24T07:52:14Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_fd55eb39ddb726d24f83",
+            "type": "email",
+            "value": "miladbabo836@gmail.com",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-28T17:46:19Z",
+            "last_seen_at": "2026-12-28T17:46:19Z",
+            "listed_at": "2026-12-28T17:47:02Z",
+            "updated_at": "2026-12-28T17:47:02Z"
         },
         {
             "object": "entity",
@@ -13690,6 +13707,23 @@
         },
         {
             "object": "entity",
+            "id": "ent_53812805980582ef91d7",
+            "type": "domain",
+            "value": "katana.xyz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-28T17:46:19Z",
+            "last_seen_at": "2026-12-28T17:46:19Z",
+            "listed_at": "2026-12-28T17:47:02Z",
+            "updated_at": "2026-12-28T17:47:02Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_7ede356d7b98f8cc9ceb",
             "type": "domain",
             "value": "kc.pvf.cc",
@@ -14877,6 +14911,23 @@
             "last_seen_at": "2026-12-24T18:47:08Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_fcaa5839bda894ea1f9c",
+            "type": "domain",
+            "value": "milad.xyz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-28T17:45:28Z",
+            "last_seen_at": "2026-12-28T17:45:28Z",
+            "listed_at": "2026-12-28T17:46:02Z",
+            "updated_at": "2026-12-28T17:46:02Z"
         },
         {
             "object": "entity",

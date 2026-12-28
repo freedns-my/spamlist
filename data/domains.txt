@@ -375,6 +375,7 @@ jy.linuxdo
 jz.linuxdo
 jzl.kz.ci
 ka.linuxdo
+katana.xyz.ci
 kc.pvf.cc
 kc.xyz.ci
 ke.nodeloc.us
@@ -445,6 +446,7 @@ mg.nodeloc.wiki
 mh.linuxdo
 mi.nodeloc.us
 micrologus.xyz.ci
+milad.xyz.ci
 mingxiao.bbroot.com
 mingxiao.new.tg
 mj.pvf.cc

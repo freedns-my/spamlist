@@ -1,15 +1,15 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-28T17:50:02Z",
+    "generated_at": "2026-12-29T22:50:03Z",
     "source": "https://spamlist.my",
     "api": "https://spamlist.my/api/v1/abuse",
     "status": "listed",
     "includes_sample": false,
     "counts": {
-        "total": 1341,
-        "emails": 429,
+        "total": 1353,
+        "emails": 430,
         "ips": 0,
-        "domains": 912
+        "domains": 923
     },
     "files": {
         "listed": "listed.json",

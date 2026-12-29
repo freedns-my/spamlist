@@ -1,3 +1,5 @@
+101.kz.ci
+123.kz.ci
 1314.linuxdo
 1m.kz.ci
 1m.nl0.net
@@ -6,6 +8,7 @@
 22do.kz.ci
 22do.pvf.cc
 22do.xyz.ci
+233.kz.ci
 33.linuxdo
 44.nodeloc.us
 44.nodeloc.wiki
@@ -27,6 +30,7 @@
 99.linuxdo
 99.nodeloc.wiki
 999.fj.kg
+a.vc.ci
 aa.linuxdo
 aa.nodeloc.wiki
 ac.pvf.cc
@@ -38,6 +42,7 @@ ag.linuxdo
 ahahafans.xyz.ci
 ahastock.kz.ci
 ahastock.pvf.cc
+ai.vc.ci
 aio.pvf.cc
 aj.nodeloc.wiki
 ak.nodeloc.wiki
@@ -175,6 +180,7 @@ dm.linuxdo
 dn.linuxdo
 dn.pvf.cc
 do.linuxdo
+dog.kz.ci
 dog.pvf.cc
 dogg.xyz.ci
 dq.linuxdo
@@ -370,6 +376,7 @@ jo.nodeloc.wiki
 jovin.kz.ci
 jt.pvf.cc
 jt.xyz.ci
+ju.kz.ci
 jw.linuxdo
 jy.linuxdo
 jz.linuxdo
@@ -566,6 +573,7 @@ ps.linuxdo
 put.pvf.cc
 pz.pvf.cc
 pz.xyz.ci
+qaq.kz.ci
 qf.nodeloc.us
 qi.xyz.ci
 qimo.kz.ci
@@ -791,6 +799,7 @@ wn.nodeloc.us
 wn.nodeloc.wiki
 wo.nodeloc.us
 wo.nodeloc.wiki
+wow.xyz.ci
 wp.nodeloc.wiki
 wq.nodeloc.us
 wq.nodeloc.wiki
@@ -823,6 +832,8 @@ xn--btty3gj6e.xyz.ci
 xn.nodeloc.us
 xn.xyz.ci
 xo.nodeloc.us
+xor.fj.kg
+xor.nl0.net
 xoxo.pvf.cc
 xoxo.xyz.ci
 xp.nodeloc.us

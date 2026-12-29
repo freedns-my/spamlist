@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-28T17:50:02Z",
-    "count": 1341,
+    "generated_at": "2026-12-29T22:50:03Z",
+    "count": 1353,
     "items": [
         {
             "object": "entity",
@@ -2790,6 +2790,23 @@
             "last_seen_at": "2026-12-24T07:52:16Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_c65ee5903d3549b75f77",
+            "type": "email",
+            "value": "icebinice@gmail.com",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:02Z",
+            "updated_at": "2026-12-29T22:48:02Z"
         },
         {
             "object": "entity",
@@ -7298,6 +7315,40 @@
         },
         {
             "object": "entity",
+            "id": "ent_9bcbb091d012f431b5ec",
+            "type": "domain",
+            "value": "101.kz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:03Z",
+            "updated_at": "2026-12-29T22:48:03Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_256b9c243b35d247e8a9",
+            "type": "domain",
+            "value": "123.kz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:03Z",
+            "updated_at": "2026-12-29T22:48:03Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_4f154125df623f2d88ec",
             "type": "domain",
             "value": "1314.linuxdo",
@@ -7431,6 +7482,23 @@
             "last_seen_at": "2026-12-24T23:51:39Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_06c30236eaad9bf378fa",
+            "type": "domain",
+            "value": "233.kz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:03Z",
+            "updated_at": "2026-12-29T22:48:03Z"
         },
         {
             "object": "entity",
@@ -7791,6 +7859,23 @@
         },
         {
             "object": "entity",
+            "id": "ent_7a8228dac1f90a5f21f5",
+            "type": "domain",
+            "value": "a.vc.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:02Z",
+            "updated_at": "2026-12-29T22:48:02Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_8dd8999485bbe41facb9",
             "type": "domain",
             "value": "aa.linuxdo",
@@ -7975,6 +8060,23 @@
             "last_seen_at": "2026-12-24T04:13:08Z",
             "listed_at": "2026-12-24T04:19:56Z",
             "updated_at": "2026-12-24T04:19:56Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_c0e777613dab8d76aed4",
+            "type": "domain",
+            "value": "ai.vc.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:02Z",
+            "updated_at": "2026-12-29T22:48:02Z"
         },
         {
             "object": "entity",
@@ -10304,6 +10406,23 @@
             "last_seen_at": "2026-12-27T01:37:29Z",
             "listed_at": "2026-12-27T01:54:32Z",
             "updated_at": "2026-12-27T01:54:32Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_20302ec79994e645e114",
+            "type": "domain",
+            "value": "dog.kz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:02Z",
+            "updated_at": "2026-12-29T22:48:02Z"
         },
         {
             "object": "entity",
@@ -13619,6 +13738,23 @@
             "last_seen_at": "2026-12-24T14:58:04Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_6697508cb5699e2cae74",
+            "type": "domain",
+            "value": "ju.kz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:45:22Z",
+            "last_seen_at": "2026-12-29T22:45:22Z",
+            "listed_at": "2026-12-29T22:46:01Z",
+            "updated_at": "2026-12-29T22:46:01Z"
         },
         {
             "object": "entity",
@@ -16951,6 +17087,23 @@
             "last_seen_at": "2026-12-24T14:58:04Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_489060a66b72a7a0d1f5",
+            "type": "domain",
+            "value": "qaq.kz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:03Z",
+            "updated_at": "2026-12-29T22:48:03Z"
         },
         {
             "object": "entity",
@@ -20779,6 +20932,23 @@
         },
         {
             "object": "entity",
+            "id": "ent_bc897679e019c19f49c1",
+            "type": "domain",
+            "value": "wow.xyz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:03Z",
+            "updated_at": "2026-12-29T22:48:03Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_24c82642838f1f57d5bf",
             "type": "domain",
             "value": "wp.nodeloc.wiki",
@@ -21320,6 +21490,40 @@
             "last_seen_at": "2026-12-27T01:38:13Z",
             "listed_at": "2026-12-27T01:54:32Z",
             "updated_at": "2026-12-27T01:54:32Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_d47685e573bd441c66fa",
+            "type": "domain",
+            "value": "xor.fj.kg",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:48:04Z",
+            "updated_at": "2026-12-29T22:48:04Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_82f27ba6e4cf21d5dea4",
+            "type": "domain",
+            "value": "xor.nl0.net",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-29T22:47:05Z",
+            "last_seen_at": "2026-12-29T22:47:05Z",
+            "listed_at": "2026-12-29T22:49:01Z",
+            "updated_at": "2026-12-29T22:49:01Z"
         },
         {
             "object": "entity",

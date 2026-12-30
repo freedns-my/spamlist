@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-29T22:50:03Z",
-    "count": 1353,
+    "generated_at": "2026-12-30T06:30:03Z",
+    "count": 1357,
     "items": [
         {
             "object": "entity",
@@ -3215,6 +3215,23 @@
             "last_seen_at": "2026-12-24T08:02:21Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_a4478bb4e76a796baa7b",
+            "type": "email",
+            "value": "juhao888@foxmail.com",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-30T06:26:51Z",
+            "last_seen_at": "2026-12-30T06:26:51Z",
+            "listed_at": "2026-12-30T06:27:02Z",
+            "updated_at": "2026-12-30T06:27:02Z"
         },
         {
             "object": "entity",
@@ -12058,6 +12075,23 @@
         },
         {
             "object": "entity",
+            "id": "ent_ff33389d860c566e9481",
+            "type": "domain",
+            "value": "goodjob.xyz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-30T06:26:26Z",
+            "last_seen_at": "2026-12-30T06:26:26Z",
+            "listed_at": "2026-12-30T06:27:02Z",
+            "updated_at": "2026-12-30T06:27:02Z"
+        },
+        {
+            "object": "entity",
             "id": "ent_436612440b7aee8a7947",
             "type": "domain",
             "value": "gp.nodeloc.us",
@@ -13755,6 +13789,23 @@
             "last_seen_at": "2026-12-29T22:45:22Z",
             "listed_at": "2026-12-29T22:46:01Z",
             "updated_at": "2026-12-29T22:46:01Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_cdffe6aee397f1829b23",
+            "type": "domain",
+            "value": "juhao888.xyz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-30T06:26:51Z",
+            "last_seen_at": "2026-12-30T06:26:51Z",
+            "listed_at": "2026-12-30T06:27:02Z",
+            "updated_at": "2026-12-30T06:27:02Z"
         },
         {
             "object": "entity",
@@ -18651,6 +18702,23 @@
             "last_seen_at": "2026-12-24T14:58:06Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_cab5a8342c2a015746c7",
+            "type": "domain",
+            "value": "sunshine.xyz.ci",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-30T06:26:44Z",
+            "last_seen_at": "2026-12-30T06:26:44Z",
+            "listed_at": "2026-12-30T06:27:02Z",
+            "updated_at": "2026-12-30T06:27:02Z"
         },
         {
             "object": "entity",

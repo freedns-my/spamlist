@@ -277,6 +277,7 @@ gl.nodeloc.us
 gm.linuxdo
 gm.nodeloc.us
 gn.nodeloc.us
+goodjob.xyz.ci
 gp.nodeloc.us
 gp.nodeloc.wiki
 gq.nodeloc.us
@@ -377,6 +378,7 @@ jovin.kz.ci
 jt.pvf.cc
 jt.xyz.ci
 ju.kz.ci
+juhao888.xyz.ci
 jw.linuxdo
 jy.linuxdo
 jz.linuxdo
@@ -665,6 +667,7 @@ st.nodeloc.wiki
 story.kz.ci
 story.pvf.cc
 story.xyz.ci
+sunshine.xyz.ci
 superc.kz.ci
 supers.kz.ci
 sw.linuxdo

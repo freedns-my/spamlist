@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-30T06:30:03Z",
-    "count": 1357,
+    "generated_at": "2026-12-31T04:10:03Z",
+    "count": 1359,
     "items": [
         {
             "object": "entity",
@@ -3419,6 +3419,23 @@
             "last_seen_at": "2026-12-24T07:52:14Z",
             "listed_at": "2026-12-26T13:47:41Z",
             "updated_at": "2026-12-26T13:47:41Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_5d6e124d65b8d7b538f3",
+            "type": "email",
+            "value": "kinglllyyy@gmail.com",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-31T04:02:23Z",
+            "last_seen_at": "2026-12-31T04:02:23Z",
+            "listed_at": "2026-12-31T04:03:01Z",
+            "updated_at": "2026-12-31T04:03:01Z"
         },
         {
             "object": "entity",
@@ -18549,6 +18566,23 @@
             "last_seen_at": "2026-12-27T01:51:18Z",
             "listed_at": "2026-12-27T01:54:32Z",
             "updated_at": "2026-12-27T01:54:32Z"
+        },
+        {
+            "object": "entity",
+            "id": "ent_df374483e2a33d91fe19",
+            "type": "domain",
+            "value": "solivale.cc.cd",
+            "status": "listed",
+            "risk_score": 70,
+            "risk_level": "high",
+            "report_count": 1,
+            "categories": [
+                "other"
+            ],
+            "first_seen_at": "2026-12-31T04:00:37Z",
+            "last_seen_at": "2026-12-31T04:00:37Z",
+            "listed_at": "2026-12-31T04:01:02Z",
+            "updated_at": "2026-12-31T04:01:02Z"
         },
         {
             "object": "entity",

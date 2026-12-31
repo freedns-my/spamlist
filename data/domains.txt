@@ -10,6 +10,8 @@
 22do.xyz.ci
 233.kz.ci
 33.linuxdo
+404.kz.ci
+404.xyz.ci
 44.nodeloc.us
 44.nodeloc.wiki
 44.pvf.cc
@@ -134,7 +136,9 @@ cmliu.kz.ci
 cmliu.pvf.cc
 cmliu.xyz.ci
 co.nodeloc.wiki
+code.xyz.ci
 coincy.kz.ci
+coverage.xyz.ci
 cq.nodeloc.us
 cr.linuxdo
 cr.nodeloc.wiki
@@ -523,6 +527,7 @@ ny.nodeloc.us
 oa.nodeloc.us
 ob.linuxdo
 oil.pvf.cc
+oio.xyz.ci
 oj.linuxdo
 ol.nodeloc.wiki
 old.pvf.cc

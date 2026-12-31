@@ -170,6 +170,7 @@ day.pvf.cc
 dcy.kz.ci
 dd.nodeloc.us
 dd.nodeloc.wiki
+ddc.xyz.ci
 de.linuxdo
 dh.pvf.cc
 dh.xyz.ci
@@ -202,6 +203,7 @@ ec.linuxdo
 ee.linuxdo
 ee.nodeloc.us
 ee.nodeloc.wiki
+eee.xyz.ci
 ef.linuxdo
 egg.pvf.cc
 eh.linuxdo
@@ -235,6 +237,7 @@ fe.nodeloc.wiki
 fee.pvf.cc
 ff.nodeloc.us
 ff.nodeloc.wiki
+fff.xyz.ci
 fg.linuxdo
 fg.nodeloc.wiki
 fh.linuxdo
@@ -322,6 +325,7 @@ hj.nodeloc.us
 hj.pvf.cc
 hj.xyz.ci
 ho.linuxdo
+hoo.xyz.ci
 hot.pvf.cc
 how.pvf.cc
 hp.linuxdo
@@ -342,6 +346,8 @@ ice.pvf.cc
 ih.linuxdo
 ii.nodeloc.us
 ii.nodeloc.wiki
+iib.xyz.ci
+iii.xyz.ci
 ij.linuxdo
 ik.linuxdo
 img.pvf.cc
@@ -375,6 +381,7 @@ jingyi.kz.ci
 jj.linuxdo
 jj.nodeloc.us
 jj.nodeloc.wiki
+jjj.xyz.ci
 jk.linuxdo
 jl.linuxdo
 jo.nodeloc.wiki
@@ -466,6 +473,7 @@ mj.pvf.cc
 mjj.pvf.cc
 mjj.xyz.ci
 mm.linuxdo
+mmm.xyz.ci
 mo.linuxdo
 moakt.kz.ci
 moakt.pvf.cc
@@ -574,6 +582,7 @@ play.pvf.cc
 pm.linuxdo
 pm.nodeloc.wiki
 pp.linuxdo
+ppp.xyz.ci
 pq.pvf.cc
 pq.xyz.ci
 ps.linuxdo
@@ -625,6 +634,7 @@ rn.nodeloc.us
 rn.xyz.ci
 ro.linuxdo
 rp.nodeloc.us
+rrr.xyz.ci
 rs.linuxdo
 rt.nodeloc.us
 ru.linuxdo
@@ -884,6 +894,7 @@ yuege.pvf.cc
 yuege.xyz.ci
 yum.pvf.cc
 yy.linuxdo
+yyy.xyz.ci
 za.linuxdo
 za.nodeloc.us
 zag.pvf.cc
